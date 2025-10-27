@@ -1,0 +1,18 @@
+# Archivos de caché y compilación
+__pycache__/
+*.pyc
+*.o
+*.so
+
+# Archivos de configuración o credenciales locales (¡ajusta según tu necesidad!)
+# .env 
+# config.ini 
+# settings.py 
+
+# Archivos de la documentación de Sphinx, si se usa
+# /docs/_build/
+
+# IDE específicos
+# .idea/       # PyCharm
+# *.swp        # Vim
+# *~           # Emacs

@@ -1,0 +1,144 @@
+AQUI ESTAN LA MAYORIA DE PRUEBAS QUE NESESITA PASAR MI PROGRAMA PARA ESTAR LISTO
+
+Plan de pruebas para matrices n x m
+Matrices pequeñas (casos básicos):
+
+Matriz 2x2.
+
+Matriz 3x3.
+
+Matriz 1x4 (una sola fila).
+
+Matriz 4x1 (una sola columna).
+
+Matrices grandes (casos extremos):
+
+Matriz 10x10.
+
+Matriz 5x20.
+
+Matriz 20x5.
+
+Casos especiales:
+
+Matriz vacía (0x0).
+
+Matriz con una sola letra (1x1).
+
+Matriz con todas las letras iguales.
+
+Matriz con palabras repetidas.
+
+Palabras de diferentes longitudes:
+
+Palabras de 1 letra.
+
+Palabras de longitud igual al tamaño de la matriz (por ejemplo, una palabra de 4 letras en una matriz 4x4).
+
+Palabras más largas que el tamaño de la matriz (deberían ser ignoradas).
+
+Palabras en diferentes direcciones:
+
+Horizontales (de izquierda a derecha y de derecha a izquierda).
+
+Verticales (de arriba a abajo y de abajo a arriba).
+
+Diagonales (en todas las direcciones posibles).
+
+Ejemplos de pruebas
+Prueba 1: Matriz 2x2
+python
+Copy
+# Matriz 2x2
+arreglos = [('A', (0, 0)), ('B', (0, 1)),
+            ('C', (1, 0)), ('D', (1, 1))]
+
+# Palabras a buscar
+palabras = [['A', 'B'],  # Horizontal
+            ['A', 'C'],  # Vertical
+            ['A', 'D'],  # Diagonal
+            ['D', 'C']]  # Diagonal inversa
+Prueba 2: Matriz 3x3
+python
+Copy
+# Matriz 3x3
+arreglos = [('A', (0, 0)), ('B', (0, 1)), ('C', (0, 2)),
+            ('D', (1, 0)), ('E', (1, 1)), ('F', (1, 2)),
+            ('G', (2, 0)), ('H', (2, 1)), ('I', (2, 2))]
+
+# Palabras a buscar
+palabras = [['A', 'B', 'C'],  # Horizontal
+            ['A', 'D', 'G'],  # Vertical
+            ['A', 'E', 'I'],  # Diagonal
+            ['C', 'E', 'G']]  # Diagonal inversa
+Prueba 3: Matriz 1x4 (una sola fila)
+python
+Copy
+# Matriz 1x4
+arreglos = [('A', (0, 0)), ('B', (0, 1)), ('C', (0, 2)), ('D', (0, 3))]
+
+# Palabras a buscar
+palabras = [['A', 'B', 'C'],  # Horizontal
+            ['B', 'C', 'D']]  # Horizontal
+Prueba 4: Matriz 4x1 (una sola columna)
+python
+Copy
+# Matriz 4x1
+arreglos = [('A', (0, 0)), ('B', (1, 0)), ('C', (2, 0)), ('D', (3, 0))]
+
+# Palabras a buscar
+palabras = [['A', 'B', 'C'],  # Vertical
+            ['B', 'C', 'D']]  # Vertical
+Prueba 5: Matriz 10x10 (caso grande)
+python
+Copy
+# Matriz 10x10 (ejemplo simplificado)
+arreglos = [('A', (i, j)) for i in range(10) for j in range(10)]
+
+# Palabras a buscar
+palabras = [['A', 'B', 'C', 'D', 'E'],  # Horizontal
+            ['A', 'K', 'U', 'E', 'O'],  # Vertical
+            ['A', 'L', 'Q', 'X', 'Z']]  # Diagonal
+Prueba 6: Matriz vacía (0x0)
+python
+Copy
+# Matriz vacía
+arreglos = []
+
+# Palabras a buscar
+palabras = [['A', 'B', 'C']]
+Prueba 7: Matriz con una sola letra (1x1)
+python
+Copy
+# Matriz 1x1
+arreglos = [('A', (0, 0))]
+
+# Palabras a buscar
+palabras = [['A']]
+Consideraciones adicionales
+Eficiencia:
+
+Asegúrate de que el código sea eficiente para matrices grandes. Por ejemplo, evita recorrer la matriz múltiples veces si no es necesario.
+
+Manejo de errores:
+
+Asegúrate de que el código maneje correctamente casos extremos, como matrices vacías o palabras más largas que la matriz.
+
+Depuración:
+
+Agrega mensajes de depuración para verificar que el código esté funcionando como se espera en cada caso.
+
+Ejemplo de salida esperada
+Para la Prueba 1 (Matriz 2x2), la salida debería ser:
+
+Copy
+Subcadena encontrada: ['A', 'B']
+Posiciones: [('A', (0, 0)), ('B', (0, 1))]
+Subcadena encontrada: ['A', 'C']
+Posiciones: [('A', (0, 0)), ('C', (1, 0))]
+Subcadena encontrada: ['A', 'D']
+Posiciones: [('A', (0, 0)), ('D', (1, 1))]
+Subcadena encontrada: ['D', 'C']
+Posiciones: [('D', (1, 1)), ('C', (1, 0))]
+¿Necesitas algo más?
+Si tienes más preguntas o necesitas ayuda para implementar alguna de estas pruebas, ¡no dudes en decírmelo! Estoy aquí para ayudarte. 😊
